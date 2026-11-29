@@ -309,6 +309,6 @@ Citra dataset berlisensi **CC BY-NC-SA 4.0** dan digunakan untuk keperluan eduka
 |---|---|
 | Penyelenggara | Aslabkom ITPLN |
 | Pemateri | Ir. Pristian Dwi Putra, ST., MT. |
-| Peserta | NAMA LENGKAP ([@NADJWA NURUL HASANAH](https://github.com/USERNAME)) |
+| Peserta | NAMA LENGKAP ([@NADJWA NURUL HASANAH](https://github.com/nurulhasanahnadjwa)) |
 
 Kerangka materi praktikum berasal dari Workshop ASLABKOM 2026. Isian, hasil, dan catatan pada repositori ini merupakan pekerjaan peserta.
